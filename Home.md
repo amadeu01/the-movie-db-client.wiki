@@ -1,0 +1,1 @@
+Aqui vou escrever um pouco do que vou aprendendo com o mentor [Ronan Rodrigo](http://github.com/ronanrodrigo).
